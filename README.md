@@ -46,30 +46,6 @@ Passionate about designing and building scalable web applications with Java and 
 
 ---
 
-## 📈 GitHub Stats
-
-![Rajeev's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark)
-
----
-
-## 🤝 Let's Connect
-
-📧 Email: your-email@example.com
-
-💼 LinkedIn: https://linkedin.com/in/your-profile
-
-🌐 Portfolio: https://your-portfolio.com
-
----
-
-> **"First, solve the problem. Then, write the code." – John Johnson**
-
-### ⭐ "Code. Learn. Build. Repeat."
-<!--
-**PoojaMT-19/PoojaMT-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 
 ### ⭐ "Code. Learn. Build. Repeat."
 Here are some ideas to get you started:
