@@ -1,8 +1,5 @@
 ## Hi there 👋
-
-<!--
-**PoojaMT-19/PoojaMT-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-# Hi 👋, I'm Pooja MT
+# Hi 👋, I'm Rajeev
 
 ### 💻 Java Full Stack Developer | Passionate Software Engineer | Problem Solver
 
@@ -68,6 +65,11 @@ Add your coding profile links here:
 - 🟡 GeeksforGeeks
 
 ---
+
+### ⭐ "Code. Learn. Build. Repeat."
+<!--
+**PoojaMT-19/PoojaMT-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 ### ⭐ "Code. Learn. Build. Repeat."
 Here are some ideas to get you started:
