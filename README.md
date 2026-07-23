@@ -8,7 +8,7 @@ Passionate about designing and building scalable web applications with Java and 
 ### 💡 About Me
 
 - 💻 Java Full Stack Developer
-- 🌱 Currently exploring Spring Boot, Angular & REST APIs
+- 🌱 Currently exploring Spring Boot, REST APIs
 - 🏗️ Building full-stack web applications
 - 📚 Constantly learning new technologies
 - 🎯 Goal: Become a Software Engineer at a leading product-based company
